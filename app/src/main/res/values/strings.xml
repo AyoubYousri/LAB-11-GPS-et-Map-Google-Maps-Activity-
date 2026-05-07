@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Google Maps Activity</string>
+
+    <!-- Strings pour la localisation -->
+    <string name="location_permission_granted">Accès à la position autorisé</string>
+    <string name="location_permission_denied">Accès à la position refusé</string>
+    <string name="gps_disabled_title">Localisation désactivée</string>
+    <string name="gps_disabled_message">Voulez-vous activer le GPS pour une meilleure expérience ?</string>
+    <string name="btn_activate">Activer</string>
+    <string name="btn_later">Plus tard</string>
+    <string name="current_position_label">Votre position actuelle</string>
+</resources>

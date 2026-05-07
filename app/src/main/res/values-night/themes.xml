@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme pour le mode nuit. -->
+    <style name="Base.Theme.GoogleMapsActivity" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Palette sombre pour le mode nuit -->
+        <item name="colorPrimary">@color/primaryLightColor</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorPrimaryContainer">@color/primaryDarkColor</item>
+        <item name="colorSecondary">@color/secondaryLightColor</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+    </style>
+</resources>
